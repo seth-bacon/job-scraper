@@ -2,6 +2,27 @@
   {
     "source": "workday",
     "company": "Zillow",
+    "title": "Marketing Specialist, Media Planning",
+    "location": "Remote-USA",
+    "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Remote-USA/Marketing-Specialist--Media-Planning_P751730-1"
+  },
+  {
+    "source": "workday",
+    "company": "Zillow",
+    "title": "Manager, Mortgage Loan Underwriting",
+    "location": "Bengaluru",
+    "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Bengaluru/Manager--Mortgage-Loan-Underwriting_P752116"
+  },
+  {
+    "source": "workday",
+    "company": "Zillow",
+    "title": "Research Program Manager",
+    "location": "Bengaluru",
+    "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Bengaluru/Research-Program-Manager_P751716-1"
+  },
+  {
+    "source": "workday",
+    "company": "Zillow",
     "title": "Title Order Specialist",
     "location": "Bengaluru",
     "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Bengaluru/Title-Order-Specialist_P752111-1"
@@ -86,13 +107,6 @@
   {
     "source": "workday",
     "company": "Zillow",
-    "title": "Research Program Manager",
-    "location": "Bengaluru",
-    "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Bengaluru/Research-Program-Manager_P751716-1"
-  },
-  {
-    "source": "workday",
-    "company": "Zillow",
     "title": "Senior Workday Analyst",
     "location": "Remote-USA",
     "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Remote-USA/Senior-Workday-Analyst_P751966-1"
@@ -114,13 +128,6 @@
   {
     "source": "workday",
     "company": "Zillow",
-    "title": "Mortgage Loan Processor",
-    "location": "Remote-USA",
-    "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Remote-USA/Mortgage-Loan-Processor_P751557"
-  },
-  {
-    "source": "workday",
-    "company": "Zillow",
     "title": "Strategic Sourcing Manager",
     "location": "Remote-USA",
     "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Remote-USA/Strategic-Sourcing-Manager_P751339-1"
@@ -138,13 +145,6 @@
     "title": "Senior Machine Learning Engineer, Rich Media Experiences",
     "location": "Remote-USA",
     "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Remote-USA/Senior-Machine-Learning-Engineer--Rich-Media-Experiences_P750278-1"
-  },
-  {
-    "source": "workday",
-    "company": "Zillow",
-    "title": "Manager, FUB Implementation",
-    "location": "Remote-USA",
-    "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Remote-USA/Manager--FUB-Implementation_P751864"
   },
   {
     "source": "workday",
@@ -296,27 +296,6 @@
   {
     "source": "workday",
     "company": "Zillow",
-    "title": "Remote Mortgage Loan Officer (West Virginia)",
-    "location": "Remote-WV",
-    "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Remote-WV/Remote-Mortgage-Loan-Officer--West-Virginia-_P749599-1"
-  },
-  {
-    "source": "workday",
-    "company": "Zillow",
-    "title": "Remote Mortgage Loan Officer (Vermont)",
-    "location": "Remote-VT",
-    "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Remote-VT/Remote-Mortgage-Loan-Officer--Vermont-_P749588-1"
-  },
-  {
-    "source": "workday",
-    "company": "Zillow",
-    "title": "Remote Mortgage Loan Officer (New Hampshire)",
-    "location": "Remote-NH",
-    "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Remote-NH/Remote-Mortgage-Loan-Officer--New-Hampshire-_P749584-1"
-  },
-  {
-    "source": "workday",
-    "company": "Zillow",
     "title": "Remote Mortgage Loan Officer (South Dakota)",
     "location": "Remote-SD",
     "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Remote-SD/Remote-Mortgage-Loan-Officer--South-Dakota-_P749657-1"
@@ -446,34 +425,6 @@
     "title": "Photographer, Zillow Media Experts (Salt Lake City, UT)",
     "location": "Remote-UT",
     "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Remote-UT/Photographer--Zillow-Media-Experts--Salt-Lake-City--UT-_P751870-1"
-  },
-  {
-    "source": "workday",
-    "company": "Zillow",
-    "title": "Product Design Intern",
-    "location": "Seattle-WA-2nd Ave",
-    "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Seattle-WA-2nd-Ave/Product-Design-Intern_P751613"
-  },
-  {
-    "source": "workday",
-    "company": "Zillow",
-    "title": "Applied Scientist (Economics) Intern",
-    "location": "Seattle-WA-2nd Ave",
-    "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Seattle-WA-2nd-Ave/Applied-Scientist--Economics--Intern_P751642-1"
-  },
-  {
-    "source": "workday",
-    "company": "Zillow",
-    "title": "Data Science Intern",
-    "location": "Seattle-WA-2nd Ave",
-    "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Seattle-WA-2nd-Ave/Data-Science-Intern_P751677-1"
-  },
-  {
-    "source": "workday",
-    "company": "Zillow",
-    "title": "Software Development Engineer - Intern",
-    "location": "Seattle-WA-2nd Ave",
-    "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Seattle-WA-2nd-Ave/Software-Development-Engineer---Intern_P751630"
   },
   {
     "source": "workday",
@@ -810,13 +761,6 @@
     "title": "Manager, Loan Review",
     "location": "Bengaluru",
     "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Bengaluru/Manager--Loan-Review_P751665"
-  },
-  {
-    "source": "workday",
-    "company": "Zillow",
-    "title": "Product Marketing Manager",
-    "location": "Remote-USA",
-    "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Remote-USA/Product-Marketing-Manager_P751596-1"
   },
   {
     "source": "workday",
@@ -1237,13 +1181,6 @@
     "title": "Senior Full Stack Software Development Engineer - Mexico",
     "location": "Mexico City",
     "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Mexico-City/Senior-Full-Stack-Software-Development-Engineer---Mexico_P751466"
-  },
-  {
-    "source": "workday",
-    "company": "Zillow",
-    "title": "Full Stack Software Development Engineer - Mexico",
-    "location": "Mexico City",
-    "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/job/Mexico-City/Full-Stack-Software-Development-Engineer---Mexico_P751464"
   },
   {
     "source": "workday",
