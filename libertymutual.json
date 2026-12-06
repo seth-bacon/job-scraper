@@ -242,13 +242,6 @@
     "company": "Liberty Mutual",
     "title": "(Job)",
     "location": "",
-    "url": "https://careers-libertymutual.icims.com/jobs/265290/solutions-engineer---cybersecurity/job"
-  },
-  {
-    "source": "icims",
-    "company": "Liberty Mutual",
-    "title": "(Job)",
-    "location": "",
     "url": "https://careers-libertymutual.icims.com/jobs/262318/casualty-claims-adjuster%2c-attorney-represented---hybrid/job"
   },
   {
@@ -1398,5 +1391,12 @@
     "title": "(Job)",
     "location": "",
     "url": "https://careers-libertymutual.icims.com/jobs/77183/senior-business-analyst---project-manager-i%2c-business-operations---enterprise-strategy-%26-innovation/job"
+  },
+  {
+    "source": "icims",
+    "company": "Liberty Mutual",
+    "title": "(Job)",
+    "location": "",
+    "url": "https://careers-libertymutual.icims.com/jobs/73830/senior-analyst%2c-portfolio-strategy-%26-management---liberty-mutual-investments/job"
   }
 ]
