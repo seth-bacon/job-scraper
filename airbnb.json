@@ -3,6 +3,13 @@
     "source": "greenhouse",
     "company": "Airbnb",
     "title": "Account Executive",
+    "location": "London, United Kingdom",
+    "url": "https://careers.airbnb.com/positions/8485054?gh_jid=8485054"
+  },
+  {
+    "source": "greenhouse",
+    "company": "Airbnb",
+    "title": "Account Executive",
     "location": "Paris, France",
     "url": "https://careers.airbnb.com/positions/8485188?gh_jid=8485188"
   },
@@ -19,13 +26,6 @@
     "title": "Account Executive",
     "location": "Berlin, Germany",
     "url": "https://careers.airbnb.com/positions/8485116?gh_jid=8485116"
-  },
-  {
-    "source": "greenhouse",
-    "company": "Airbnb",
-    "title": "Account Executive",
-    "location": "London, United Kingdom",
-    "url": "https://careers.airbnb.com/positions/8485054?gh_jid=8485054"
   },
   {
     "source": "greenhouse",
@@ -276,7 +276,7 @@
     "source": "greenhouse",
     "company": "Airbnb",
     "title": "Machine Learning Engineer, Assistance Engineering",
-    "location": "China",
+    "location": "Beijing, China",
     "url": "https://careers.airbnb.com/positions/7716341?gh_jid=7716341"
   },
   {
@@ -325,15 +325,15 @@
     "source": "greenhouse",
     "company": "Airbnb",
     "title": "Market Associate",
-    "location": "Paris, France",
-    "url": "https://careers.airbnb.com/positions/8306218?gh_jid=8306218"
+    "location": "Barcelona, Spain",
+    "url": "https://careers.airbnb.com/positions/8300839?gh_jid=8300839"
   },
   {
     "source": "greenhouse",
     "company": "Airbnb",
     "title": "Market Associate",
-    "location": "Barcelona, Spain",
-    "url": "https://careers.airbnb.com/positions/8300839?gh_jid=8300839"
+    "location": "Paris, France",
+    "url": "https://careers.airbnb.com/positions/8306218?gh_jid=8306218"
   },
   {
     "source": "greenhouse",
@@ -360,15 +360,15 @@
     "source": "greenhouse",
     "company": "Airbnb",
     "title": "Market Manager",
-    "location": "South Carolina, United States",
-    "url": "https://careers.airbnb.com/positions/8260010?gh_jid=8260010"
+    "location": "Illinois, United States",
+    "url": "https://careers.airbnb.com/positions/8485832?gh_jid=8485832"
   },
   {
     "source": "greenhouse",
     "company": "Airbnb",
     "title": "Market Manager",
-    "location": "Illinois, United States",
-    "url": "https://careers.airbnb.com/positions/8485832?gh_jid=8485832"
+    "location": "Tennessee, United States",
+    "url": "https://careers.airbnb.com/positions/8485894?gh_jid=8485894"
   },
   {
     "source": "greenhouse",
@@ -381,6 +381,13 @@
     "source": "greenhouse",
     "company": "Airbnb",
     "title": "Market Manager",
+    "location": "South Carolina, United States",
+    "url": "https://careers.airbnb.com/positions/8260010?gh_jid=8260010"
+  },
+  {
+    "source": "greenhouse",
+    "company": "Airbnb",
+    "title": "Market Manager",
     "location": "Milan, Italy",
     "url": "https://careers.airbnb.com/positions/8485143?gh_jid=8485143"
   },
@@ -388,8 +395,8 @@
     "source": "greenhouse",
     "company": "Airbnb",
     "title": "Market Manager",
-    "location": "London, United Kingdom",
-    "url": "https://careers.airbnb.com/positions/8336893?gh_jid=8336893"
+    "location": "Missouri, United States",
+    "url": "https://careers.airbnb.com/positions/8260061?gh_jid=8260061"
   },
   {
     "source": "greenhouse",
@@ -402,8 +409,8 @@
     "source": "greenhouse",
     "company": "Airbnb",
     "title": "Market Manager",
-    "location": "Missouri, United States",
-    "url": "https://careers.airbnb.com/positions/8260061?gh_jid=8260061"
+    "location": "London, United Kingdom",
+    "url": "https://careers.airbnb.com/positions/8336893?gh_jid=8336893"
   },
   {
     "source": "greenhouse",
@@ -506,13 +513,6 @@
   {
     "source": "greenhouse",
     "company": "Airbnb",
-    "title": "Principal, Strategic Finance & Analytics, Technology",
-    "location": "United States",
-    "url": "https://careers.airbnb.com/positions/8275416?gh_jid=8275416"
-  },
-  {
-    "source": "greenhouse",
-    "company": "Airbnb",
     "title": "Product Manager, AI Trip Planning",
     "location": "San Francisco, CA",
     "url": "https://careers.airbnb.com/positions/8231431?gh_jid=8231431"
@@ -557,14 +557,14 @@
     "company": "Airbnb",
     "title": "Programs and Business Operations Lead",
     "location": "San Francisco, United States",
-    "url": "https://careers.airbnb.com/positions/8431335?gh_jid=8431335"
+    "url": "https://careers.airbnb.com/positions/8431393?gh_jid=8431393"
   },
   {
     "source": "greenhouse",
     "company": "Airbnb",
     "title": "Programs and Business Operations Lead",
     "location": "San Francisco, United States",
-    "url": "https://careers.airbnb.com/positions/8431393?gh_jid=8431393"
+    "url": "https://careers.airbnb.com/positions/8431335?gh_jid=8431335"
   },
   {
     "source": "greenhouse",
@@ -737,23 +737,9 @@
   {
     "source": "greenhouse",
     "company": "Airbnb",
-    "title": "Senior Key Accounts Manager",
-    "location": "London, United Kingdom",
-    "url": "https://careers.airbnb.com/positions/8383070?gh_jid=8383070"
-  },
-  {
-    "source": "greenhouse",
-    "company": "Airbnb",
-    "title": "Senior Key Accounts Manager",
-    "location": "Paris, France",
-    "url": "https://careers.airbnb.com/positions/8383084?gh_jid=8383084"
-  },
-  {
-    "source": "greenhouse",
-    "company": "Airbnb",
-    "title": "Senior Key Accounts Manager",
-    "location": "Amsterdam, Netherlands",
-    "url": "https://careers.airbnb.com/positions/8383090?gh_jid=8383090"
+    "title": "Senior Integration Engineer",
+    "location": "San Francisco, CA",
+    "url": "https://careers.airbnb.com/positions/8495251?gh_jid=8495251"
   },
   {
     "source": "greenhouse",
@@ -766,8 +752,29 @@
     "source": "greenhouse",
     "company": "Airbnb",
     "title": "Senior Key Accounts Manager",
+    "location": "Amsterdam, Netherlands",
+    "url": "https://careers.airbnb.com/positions/8383090?gh_jid=8383090"
+  },
+  {
+    "source": "greenhouse",
+    "company": "Airbnb",
+    "title": "Senior Key Accounts Manager",
+    "location": "Paris, France",
+    "url": "https://careers.airbnb.com/positions/8383084?gh_jid=8383084"
+  },
+  {
+    "source": "greenhouse",
+    "company": "Airbnb",
+    "title": "Senior Key Accounts Manager",
     "location": "Barcelona or Madrid, Spain",
     "url": "https://careers.airbnb.com/positions/8382875?gh_jid=8382875"
+  },
+  {
+    "source": "greenhouse",
+    "company": "Airbnb",
+    "title": "Senior Key Accounts Manager",
+    "location": "London, United Kingdom",
+    "url": "https://careers.airbnb.com/positions/8383070?gh_jid=8383070"
   },
   {
     "source": "greenhouse",
@@ -780,7 +787,7 @@
     "source": "greenhouse",
     "company": "Airbnb",
     "title": "Senior Machine Learning Engineer, Assistance Engineering",
-    "location": "China",
+    "location": "Beijing, China",
     "url": "https://careers.airbnb.com/positions/7975743?gh_jid=7975743"
   },
   {
@@ -898,13 +905,6 @@
   {
     "source": "greenhouse",
     "company": "Airbnb",
-    "title": "Senior Program Operations Manager",
-    "location": "United States",
-    "url": "https://careers.airbnb.com/positions/8412834?gh_jid=8412834"
-  },
-  {
-    "source": "greenhouse",
-    "company": "Airbnb",
     "title": "Senior Security Engineer, Threat Detection & Incident Response",
     "location": "London, United Kingdom",
     "url": "https://careers.airbnb.com/positions/8374537?gh_jid=8374537"
@@ -936,13 +936,6 @@
     "title": "Senior Software Engineer, iOS Platform",
     "location": "United States",
     "url": "https://careers.airbnb.com/positions/8262812?gh_jid=8262812"
-  },
-  {
-    "source": "greenhouse",
-    "company": "Airbnb",
-    "title": "Senior Software Engineer, Marketing Technology",
-    "location": "San Francisco, CA",
-    "url": "https://careers.airbnb.com/positions/8347087?gh_jid=8347087"
   },
   {
     "source": "greenhouse",
@@ -1039,14 +1032,14 @@
     "source": "greenhouse",
     "company": "Airbnb",
     "title": "Spécialiste au Support Premium (Italien)",
-    "location": "Montréal, Canada / Toronto, Canada / Vancouver, Canada",
+    "location": "Montréal, Canada / Toronto, Canada",
     "url": "https://careers.airbnb.com/positions/8417975?gh_jid=8417975"
   },
   {
     "source": "greenhouse",
     "company": "Airbnb",
     "title": "Spécialiste, Sécurité",
-    "location": "Canada",
+    "location": "Montreal, Canada",
     "url": "https://careers.airbnb.com/positions/7417294?gh_jid=7417294"
   },
   {
@@ -1137,15 +1130,22 @@
     "source": "greenhouse",
     "company": "Airbnb",
     "title": "Staff Software Engineer, Prototyping Platform (Full Stack)",
-    "location": "United States",
+    "location": "San Francisco Bay Area, CA",
     "url": "https://careers.airbnb.com/positions/8325753?gh_jid=8325753"
   },
   {
     "source": "greenhouse",
     "company": "Airbnb",
     "title": "Staff Technical Program Manager, App & Cloud Infrastructure",
-    "location": "United States",
+    "location": "San Francisco Bay Area, CA",
     "url": "https://careers.airbnb.com/positions/8458256?gh_jid=8458256"
+  },
+  {
+    "source": "greenhouse",
+    "company": "Airbnb",
+    "title": "Supervisor - Trust and Safety Operations",
+    "location": "Bangalore, India",
+    "url": "https://careers.airbnb.com/positions/8327049?gh_jid=8327049"
   },
   {
     "source": "greenhouse",
@@ -1165,7 +1165,7 @@
     "source": "greenhouse",
     "company": "Airbnb",
     "title": "Support Specialist, Premium (Italian)",
-    "location": "Montréal, Canada / Toronto, Canada / Vancouver, Canada",
+    "location": "Montreal, Canada / Toronto, Canada",
     "url": "https://careers.airbnb.com/positions/8417974?gh_jid=8417974"
   },
   {
@@ -1179,8 +1179,15 @@
     "source": "greenhouse",
     "company": "Airbnb",
     "title": "Support Specialist, Safety",
-    "location": "Canada",
+    "location": "Montreal, Canada",
     "url": "https://careers.airbnb.com/positions/7417293?gh_jid=7417293"
+  },
+  {
+    "source": "greenhouse",
+    "company": "Airbnb",
+    "title": "Support Specialist, Safety",
+    "location": "Gurugram, India",
+    "url": "https://careers.airbnb.com/positions/8491842?gh_jid=8491842"
   },
   {
     "source": "greenhouse",
